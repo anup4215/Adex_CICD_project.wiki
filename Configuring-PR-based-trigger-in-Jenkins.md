@@ -2,11 +2,11 @@
 Ensure you have a running Jenkins server and a GitHub repository.
 Setup:
 1.	Install the required Jenkins plugins mentioned in the table below:
-•	GitHub Pull Request Builder (Version 1.42.1)
-•	Git (Version 4.2.2)
-•	GitHub Plugin (Version 1.30.0)
-•	GitHub API (Version 1.114.1)
-GitHub Pull Request Builder Plugin:
+* GitHub Pull Request Builder (Version 1.42.1)
+* Git (Version 4.2.2)
+* GitHub Plugin (Version 1.30.0)
+* GitHub API (Version 1.114.1)
+### GitHub Pull Request Builder Plugin:
 •	This plugin is essential for handling pull requests and triggering Jenkins builds based on them.
 •	It exposes a webhook URL (e.g., `<yourJenkins>/ghprbhook/`) that GitHub will use to send metadata.
 •	Configure this plugin to:
