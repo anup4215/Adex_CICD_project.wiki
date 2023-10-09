@@ -1,6 +1,6 @@
-Prerequisites:
+## Prerequisites:
  Ensure that you have a running Jenkins server and a Gmail account. Additionally, make sure that "insecure apps" access is enabled for your Gmail account.
-Initial Setup:
+## Initial Setup:
 1.	Install the "Email Extension Plugin" in Jenkins.
 2.	Once the plugin is installed in Jenkins, go to "Manage Jenkins" and click on "Configure System." In the "E-mail Notification" section, configure the following details as shown in the provided image.
 This is for verifying the mail configuration.
@@ -18,11 +18,13 @@ This is for verifying the mail configuration.
 
  
 4.	To send customized emails, you can use the following code as part of your Jenkins pipeline script:
+```
 post {
 		always {
 			mail bcc: '', body: "<br>Project: ${env.JOB_NAME} <br>Build Number: ${env.BUILD_NUMBER} <br> URL de build: ${env.BUILD_URL}", cc: '', charset: 'UTF-8', from: '', mimeType: 'text/html', replyTo: '', subject: "${currentBuild.result} CI: Project name -> ${env.JOB_NAME}", to: "anup.mhrzan7@gmail.com";  
 		}
 	}
+```
 5.	Make sure that the Gmail account used for authentication in Jenkins has "Less secure apps access" enabled. You can check and enable this setting in your Gmail account settings.
 ![image](https://github.com/anup4215/Adex_CICD_project/assets/17266488/b9d9327f-fd9a-48ce-8b86-eab5bcab134f)
 
