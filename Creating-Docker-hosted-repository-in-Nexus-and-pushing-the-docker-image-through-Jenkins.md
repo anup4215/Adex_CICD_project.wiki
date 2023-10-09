@@ -1,5 +1,5 @@
 ## Prerequisites:
- Ensure that you have Jenkins and Nexus servers up and running. By default, Jenkins runs on port 8080, and Nexus on port 8081. If you're using Ubuntu, you can refer to a guide for installation.
+ Ensure that you have Jenkins and Nexus servers up and running. By default, Jenkins runs on port 8080, and Nexus on port 8081. If you're using Ubuntu, you can refer to a guide for installation. [Link](https://github.com/anup4215/Adex_CICD_project/blob/main/tools_installation_guide.md)
 ## Initial Setup:
 1.	In Nexus, start by clicking on the gear icon, then navigate to "Repositories," and select "Create Repository" to set up a new repository.
 ![image](https://github.com/anup4215/Adex_CICD_project/assets/17266488/c82d6088-6a20-4086-a182-3d38a4cdf1f4)
