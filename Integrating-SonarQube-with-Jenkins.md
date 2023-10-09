@@ -34,14 +34,15 @@ Add a new credential of kind "Secret Text" and paste the token in the "Secret" f
 
  
 •	Provide a name for the webhook and the URL of your Jenkins server suffixed with "/sonarqube-webhook/".
+``` 
+timeout(time: 1, unit: 'HOURS') {
+                      def qg = waitForQualityGate()
+                      if (qg.status != 'OK') {
+                           error "Pipeline aborted due to quality gate failure: ${qg.status}"
+                      }
+                    }
 ```
-timeout(time: 1, unit: 'HOURS') { 
-def qg = waitForQualityGate()
- if (qg.status != 'OK') { 
-error "Pipeline aborted due to quality gate failure: ${qg.status}"
- } 
-}
-```
+
 4.	In your Jenkinsfile (pipeline script), include a stage to verify your code against SonarQube's quality gate. If your code meets the quality gate criteria, the build will proceed; otherwise, it will stop at that stage.
 ![image](https://github.com/anup4215/Adex_CICD_project/assets/17266488/cc0e9313-7abf-4814-89a2-819e786f18ae)
 
