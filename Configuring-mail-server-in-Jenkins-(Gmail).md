@@ -31,7 +31,7 @@ post {
  
 6.	In some cases, you may need to perform additional settings for Gmail, such as allowing access from outside sources. This can be done by following the instructions at https://g.co/allowaccess. This step may be necessary to resolve certain issues.
 7.	You can customize the default email subject using variables such as `$PROJECT_NAME`, `$BUILD_NUMBER`, and `$BUILD_STATUS`. For example:
-•	Default Subject: `$PROJECT_NAME - Build # $BUILD_NUMBER - $BUILD_STATUS!`
-•	Default Subject (Alternative):`$PROJECT_NAME - Build # $BUILD_NUMBER - $BUILD_STATUS:`
+* Default Subject: `$PROJECT_NAME - Build # $BUILD_NUMBER - $BUILD_STATUS!`
+* Default Subject (Alternative):`$PROJECT_NAME - Build # $BUILD_NUMBER - $BUILD_STATUS:`
 8.	To view the results of email notifications, check the console output at the provided `$BUILD_URL`.
 In summary, these steps guide you through configuring a Gmail-based mail server in Jenkins, allowing you to send customized email notifications as part of your Jenkins pipelines. Make sure to enable the necessary Gmail settings and perform any additional steps if required for external access.
