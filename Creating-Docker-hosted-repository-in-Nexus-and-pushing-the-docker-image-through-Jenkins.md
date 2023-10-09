@@ -1,6 +1,6 @@
-Prerequisites:
+## Prerequisites:
  Ensure that you have Jenkins and Nexus servers up and running. By default, Jenkins runs on port 8080, and Nexus on port 8081. If you're using Ubuntu, you can refer to a guide for installation.
-Initial Setup:
+## Initial Setup:
 1.	In Nexus, start by clicking on the gear icon, then navigate to "Repositories," and select "Create Repository" to set up a new repository.
 ![image](https://github.com/anup4215/Adex_CICD_project/assets/17266488/c82d6088-6a20-4086-a182-3d38a4cdf1f4)
 
@@ -20,13 +20,13 @@ Initial Setup:
 
  
 4.	On your Jenkins host, you need to configure Insecure Registries to allow connections to your Nexus repository. To do this:
-•	Edit or create a file at /etc/docker/daemon.json on your Jenkins host.
+•	Edit or create a file at `/etc/docker/daemon.json` on your Jenkins host.
 •	Add the following details, specifying the IP address of your Nexus machine and the chosen port (8083):
-{ "insecure-registries": ["nexus_machine_ip:8083"] } 
+`{ "insecure-registries": ["nexus_machine_ip:8083"] } `
 5.	After making changes, apply them by restarting the Docker service:
-systemctl restart docker 
+`systemctl restart docker `
 6.	To verify that the registry has been successfully added, you can check the Docker configuration by running:
 docker info 
 7.	Finally, from your Jenkins host, you can test the Docker registry connection by executing:
-docker login -u nexus_username -p nexus_pass nexus_ip:8083 
+`docker login -u nexus_username -p nexus_pass nexus_ip:8083 `
 In summary, these steps guide you through creating a Docker hosted repository in Nexus, configuring Docker to recognize the Nexus registry, and testing the connection from your Jenkins host. This enables you to push Docker images to the Nexus repository as part of your CI/CD pipeline.
