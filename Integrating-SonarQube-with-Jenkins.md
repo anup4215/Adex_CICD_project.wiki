@@ -1,6 +1,6 @@
-# Prerequisite:
+## Prerequisite:
  Make sure you have Jenkins and SonarQube servers up and running. Jenkins typically runs on port 8080, and SonarQube on port 9000.
-# Initial Setup:
+## Initial Setup:
 1. 	In Jenkins, install the required plugins: Docker, SonarQube, and Sonar Quality Gate Plugin. You can do this by navigating to "Manage Jenkins" > "Manage Plugins" > "Available" tab and searching for these plugins.
 ![image](https://github.com/anup4215/Adex_CICD_project/assets/17266488/2c83f002-721c-439c-959a-1741c8ad4ee7)
 
